@@ -181,26 +181,89 @@
   }
 }
 @layer utilities {
+  .relative {
+    position: relative;
+  }
+  .top-\[-0px\] {
+    top: -0px;
+  }
+  .top-\[-20px\] {
+    top: -20px;
+  }
+  .top-\[-70px\] {
+    top: -70px;
+  }
+  .top-\[-120px\] {
+    top: -120px;
+  }
+  .right-\[100px\] {
+    right: 100px;
+  }
+  .right-\[120px\] {
+    right: 120px;
+  }
   .m-0 {
     margin: calc(var(--spacing) * 0);
   }
   .m-auto {
     margin: auto;
   }
+  .mt-\[0px\] {
+    margin-top: 0px;
+  }
   .mt-\[1\] {
     margin-top: 1;
+  }
+  .mt-\[5px\] {
+    margin-top: 5px;
   }
   .mt-\[10px\] {
     margin-top: 10px;
   }
+  .mt-\[15px\] {
+    margin-top: 15px;
+  }
   .mt-\[20px\] {
     margin-top: 20px;
+  }
+  .mt-\[25px\] {
+    margin-top: 25px;
   }
   .mt-\[30px\] {
     margin-top: 30px;
   }
+  .mt-\[40px\] {
+    margin-top: 40px;
+  }
+  .mt-\[60px\] {
+    margin-top: 60px;
+  }
   .mt-\[120px\] {
     margin-top: 120px;
+  }
+  .ml-\[0px\] {
+    margin-left: 0px;
+  }
+  .ml-\[10px\] {
+    margin-left: 10px;
+  }
+  .ml-\[50px\] {
+    margin-left: 50px;
+  }
+  .ml-\[90px\] {
+    margin-left: 90px;
+  }
+  .ml-\[100px\] {
+    margin-left: 100px;
+  }
+  .ml-\[110px\] {
+    margin-left: 110px;
+  }
+  .ml-\[120px\] {
+    margin-left: 120px;
+  }
+  .ml-\[130px\] {
+    margin-left: 130px;
   }
   .flex {
     display: flex;
@@ -280,6 +343,9 @@
   .h-\[80px\] {
     height: 80px;
   }
+  .h-\[97\] {
+    height: 97;
+  }
   .h-\[99\] {
     height: 99;
   }
@@ -292,11 +358,23 @@
   .h-\[150px\] {
     height: 150px;
   }
+  .h-\[700px\] {
+    height: 700px;
+  }
   .h-\[740px\] {
     height: 740px;
   }
+  .h-\[770px\] {
+    height: 770px;
+  }
   .h-\[970px\] {
     height: 970px;
+  }
+  .h-\[973\.93994140625\] {
+    height: 973.93994140625;
+  }
+  .h-\[973\] {
+    height: 973;
   }
   .h-\[974px\] {
     height: 974px;
@@ -306,6 +384,9 @@
   }
   .w-\[0px\] {
     width: 0px;
+  }
+  .w-\[1px\] {
+    width: 1px;
   }
   .w-\[8px\] {
     width: 8px;
@@ -388,6 +469,9 @@
   .w-\[540px\] {
     width: 540px;
   }
+  .w-\[811px\] {
+    width: 811px;
+  }
   .w-\[890px\] {
     width: 890px;
   }
@@ -396,6 +480,9 @@
   }
   .w-\[900px\] {
     width: 900px;
+  }
+  .w-\[901px\] {
+    width: 901px;
   }
   .w-\[1100px\] {
     width: 1100px;
