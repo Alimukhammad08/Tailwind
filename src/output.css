@@ -8,6 +8,7 @@
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
     --color-amber-200: oklch(92.4% 0.12 95.746);
+    --color-cyan-200: oklch(91.7% 0.08 205.041);
     --spacing: 0.25rem;
     --text-xs: 0.75rem;
     --text-xs--line-height: calc(1 / 0.75);
@@ -177,23 +178,74 @@
   }
 }
 @layer utilities {
-  .col-start-auto {
-    grid-column-start: auto;
+  .m-auto {
+    margin: auto;
   }
-  .mt-0 {
-    margin-top: calc(var(--spacing) * 0);
-  }
-  .mt-30 {
-    margin-top: calc(var(--spacing) * 30);
-  }
-  .mt-40 {
-    margin-top: calc(var(--spacing) * 40);
-  }
-  .mt-50 {
-    margin-top: calc(var(--spacing) * 50);
+  .flex {
+    display: flex;
   }
   .table {
     display: table;
+  }
+  .h-\[100px\] {
+    height: 100px;
+  }
+  .h-\[970px\] {
+    height: 970px;
+  }
+  .h-\[974px\] {
+    height: 974px;
+  }
+  .w-1110 {
+    width: calc(var(--spacing) * 1110);
+  }
+  .w-\[10px\] {
+    width: 10px;
+  }
+  .w-\[100px\] {
+    width: 100px;
+  }
+  .w-\[110px\] {
+    width: 110px;
+  }
+  .w-\[120px\] {
+    width: 120px;
+  }
+  .w-\[130px\] {
+    width: 130px;
+  }
+  .w-\[1100px\] {
+    width: 1100px;
+  }
+  .w-\[1110px\] {
+    width: 1110px;
+  }
+  .w-\[1200px\] {
+    width: 1200px;
+  }
+  .w-\[1290px\] {
+    width: 1290px;
+  }
+  .w-\[1300px\] {
+    width: 1300px;
+  }
+  .w-\[1330px\] {
+    width: 1330px;
+  }
+  .w-\[1340px\] {
+    width: 1340px;
+  }
+  .w-\[1350px\] {
+    width: 1350px;
+  }
+  .w-\[1360px\] {
+    width: 1360px;
+  }
+  .w-\[1400px\] {
+    width: 1400px;
+  }
+  .w-\[1501px\] {
+    width: 1501px;
   }
   .border-collapse {
     border-collapse: collapse;
@@ -201,65 +253,21 @@
   .resize {
     resize: both;
   }
-  .gap-1 {
-    gap: calc(var(--spacing) * 1);
-  }
-  .gap-1\.5 {
-    gap: calc(var(--spacing) * 1.5);
-  }
-  .gap-3 {
-    gap: calc(var(--spacing) * 3);
-  }
-  .gap-10 {
-    gap: calc(var(--spacing) * 10);
-  }
-  .gap-30 {
-    gap: calc(var(--spacing) * 30);
+  .items-center {
+    align-items: center;
   }
   .border {
     border-style: var(--tw-border-style);
     border-width: 1px;
   }
-  .text-center {
-    text-align: center;
+  .bg-\[red\] {
+    background-color: red;
   }
-  .text-2xl {
-    font-size: var(--text-2xl);
-    line-height: var(--tw-leading, var(--text-2xl--line-height));
+  .bg-cyan-200 {
+    background-color: var(--color-cyan-200);
   }
-  .text-3xl {
-    font-size: var(--text-3xl);
-    line-height: var(--tw-leading, var(--text-3xl--line-height));
-  }
-  .text-4xl {
-    font-size: var(--text-4xl);
-    line-height: var(--tw-leading, var(--text-4xl--line-height));
-  }
-  .text-6xl {
-    font-size: var(--text-6xl);
-    line-height: var(--tw-leading, var(--text-6xl--line-height));
-  }
-  .text-9xl {
-    font-size: var(--text-9xl);
-    line-height: var(--tw-leading, var(--text-9xl--line-height));
-  }
-  .text-xl {
-    font-size: var(--text-xl);
-    line-height: var(--tw-leading, var(--text-xl--line-height));
-  }
-  .text-xs {
-    font-size: var(--text-xs);
-    line-height: var(--tw-leading, var(--text-xs--line-height));
-  }
-  .text-\[25px\] {
-    font-size: 25px;
-  }
-  .font-bold {
-    --tw-font-weight: var(--font-weight-bold);
-    font-weight: var(--font-weight-bold);
-  }
-  .text-amber-200 {
-    color: var(--color-amber-200);
+  .text-\[red\] {
+    color: red;
   }
   .underline {
     text-decoration-line: underline;
@@ -274,10 +282,6 @@
   inherits: false;
   initial-value: solid;
 }
-@property --tw-font-weight {
-  syntax: "*";
-  inherits: false;
-}
 @property --tw-outline-style {
   syntax: "*";
   inherits: false;
@@ -287,7 +291,6 @@
   @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
     *, ::before, ::after, ::backdrop {
       --tw-border-style: solid;
-      --tw-font-weight: initial;
       --tw-outline-style: solid;
     }
   }
